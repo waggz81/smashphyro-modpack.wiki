@@ -38,13 +38,17 @@ deuxvis@linuxbox:/tmp$ sudo pip3 install -r curseDownloader-master/requirements.
 ```
 
 
-  * Use curseDownloader to fetch the mods files.
+  * Use curseDownloader to fetch the mods files : 
 ```shell
 deuxvis@linuxbox:/tmp$ cd smashphyro
 deuxvis@linuxbox:/tmp/smashphyro$ python3 ../curseDownloader-master/downloader.py --manifest ./manifest.json
 ```
-    * Then just click the 'Download mods' button and wait for it to complete - it should display "Unpacking Complete", and the mod files should have been fetched into a "minecraft/mods" subfolder.
-    * You can then close the curseDownloader window - and remove its folder if you don't think you'll use it again.
+
+
+  * Then just click the 'Download mods' button and wait for it to complete - it should display "Unpacking Complete", and the mod files should have been fetched into a "minecraft/mods" subfolder.
+
+
+  * You can now close the curseDownloader window - and remove its folder if you don't think you'll use it again.
 
 
   * Install MultiMC from https://multimc.org/#Download, choosing the appropriate package for your Linux distribution.
