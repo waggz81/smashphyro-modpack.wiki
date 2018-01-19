@@ -13,6 +13,7 @@ This how-to was inspired by Draconicrose's youtube tutorial, if you rather watch
   * curseDownloader to fetch all the mods for you. https://github.com/TOLoneWolf/curseDownloader
 
   * MultiMC as a launcher https://multimc.org
+    * Note : I tried to use the "Import modpack" feature of MultiMC but ended up with wrong versions of some mods, so we still need to use curseDownloader apparently.
 
 
 
